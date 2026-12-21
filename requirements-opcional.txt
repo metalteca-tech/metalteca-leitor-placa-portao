@@ -1,0 +1,6 @@
+# Só pra leitura real de câmera/imagem. A lógica e os testes rodam sem nada.
+# Escolha UM runtime ONNX (o fast-alpr não instala nenhum por padrão):
+fast-alpr[onnx]          # CPU (mini PC da portaria)
+# fast-alpr[onnx-gpu]    # NVIDIA
+# fast-alpr[onnx-openvino]  # Intel
+opencv-python-headless

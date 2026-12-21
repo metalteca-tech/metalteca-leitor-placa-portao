@@ -1,0 +1,6 @@
+# Placas autorizadas do condomínio — uma por linha (placas fictícias).
+# Formato: PLACA ; unidade ; validade opcional (visitante)
+# Copie para placas-autorizadas.txt e cadastre os moradores de verdade.
+ABC1D23 ; Bloco A apto 101
+XYZ9876 ; Bloco B apto 204
+VIS2T34 ; Visitante apto 204 ; visitante ate 2026-12-31

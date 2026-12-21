@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+eventos.csv
+eventos.db
+config.json
+placas-autorizadas.txt
+.env
